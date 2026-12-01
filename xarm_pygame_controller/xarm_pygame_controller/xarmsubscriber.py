@@ -20,7 +20,7 @@ class MinimalSubscriber(Node):
 
         self.subscription = self.create_subscription(
             String,
-            'student_data',
+            'target_xy',
             self.listener_callback,
             10)
         

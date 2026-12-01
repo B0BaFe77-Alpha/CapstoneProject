@@ -15,15 +15,17 @@ setup(
     zip_safe=True,
     maintainer='webot',
     maintainer_email='20147422@tafe.wa.edu.au',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    description='Capstone project ROS 2 Python package, pygame publisher connects to a ros2 subscriber that moves an xArm',
+    license='MIT',
     extras_require={
         'test': [
             'pytest',
         ],
     },
-    entry_points={
+     entry_points={
         'console_scripts': [
+            'pygamepublisher = xarm_pygame_controller.pygamepublisher:main',
+            'xarmsubscriber = xarm_pygame_controller.xarmsubscriber:main',
         ],
     },
 )

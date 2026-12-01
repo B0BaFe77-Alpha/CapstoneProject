@@ -3,9 +3,9 @@
 <package format="3">
   <name>xarm_pygame_controller</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Capstone project ROS 2 Python package, pygame publisherconects to a ros2 subscriber that moves an xArm</description>
   <maintainer email="20147422@tafe.wa.edu.au">webot</maintainer>
-  <license>TODO: License declaration</license>
+  <license>MIT</license>
 
   <depend>rclpy</depend>
   <depend>std_msgs</depend>
