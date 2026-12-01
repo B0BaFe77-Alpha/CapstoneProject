@@ -1,15 +1,15 @@
 from setuptools import find_packages, setup
 
-package_name = 'student_xarm_control'
+xarm_pygame_controller = 'student_xarm_control'
 
 setup(
-    name=package_name,
+    name=xarm_pygame_controller,
     version='0.0.0',
     packages=find_packages(exclude=['test']),
     data_files=[
         ('share/ament_index/resource_index/packages',
-            ['resource/' + package_name]),
-        ('share/' + package_name, ['package.xml']),
+            ['resource/' + xarm_pygame_controller]),
+        ('share/' + xarm_pygame_controller, ['package.xml']),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
