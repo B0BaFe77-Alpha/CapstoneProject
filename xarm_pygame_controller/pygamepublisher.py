@@ -10,6 +10,7 @@ import xarm
 # except Exception as e:
 #     raise Exception("xArm not connected please check the connection of the arm")
 class PyGamePublisher(Node):
+    """ sets up a pygame window and publishes the x and y coordinates of mouse clicks to the 'target_xy' topic. The coordinates are displayed on the pygame window as well."""
     def __init__(self):
         super().__init__('student_publisher')
 
@@ -35,7 +36,14 @@ class PyGamePublisher(Node):
         
 
     def timer_callback(self):
-
+        """
+        Timer callback function that handles pygame events, updates the display, and publishes mouse click coordinates to the 'target_xy' topic.
+        args:
+            None
+        returns:
+            the message for the x and y coordinates of the mouse click in the format "X: <value>, Y: <value>".  
+        raises:
+            None"""
         for event in pygame.event.get():
 
             if event.type == pygame.QUIT:

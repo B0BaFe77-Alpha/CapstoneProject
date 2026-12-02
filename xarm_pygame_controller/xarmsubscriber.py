@@ -27,7 +27,16 @@ class MinimalSubscriber(Node):
         self.messageNum = 0
 
     def listener_callback(self, msg):
-
+        """
+        Callback function for the subscriber. It receives a message of type String and extracts the x and y coordinates from it. It then calculates the corresponding servo positions and sends them to the xArm controller.
+        args:
+            msg (String): The message received from the 'target_xy' topic, containing the x and y coordinates in the format "x:<value>,y:<value>".
+        returns:
+            None
+        
+        raises:
+            Exception: If the xArm controller is not connected.
+        """
         self.messageNum += 1
 
         x = int(msg.data.split(",")[0].split(":")[1])
