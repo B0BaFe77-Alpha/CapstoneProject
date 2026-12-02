@@ -1,6 +1,6 @@
 from setuptools import find_packages, setup
 
-package_name = 'student_xarm_control'
+package_name = 'xarm_pygame_controller'
 
 setup(
     name=package_name,
@@ -13,15 +13,19 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='Asher',
+    maintainer='webot',
     maintainer_email='20147422@tafe.wa.edu.au',
-    description='ROS 2 package for controlling an xArm using Pygame coordinates',
+    description='Capstone project ROS 2 Python package, pygame publisher connects to a ros2 subscriber that moves an xArm',
     license='MIT',
-    tests_require=['pytest'],
-    entry_points={
+    extras_require={
+        'test': [
+            'pytest',
+        ],
+    },
+     entry_points={
         'console_scripts': [
-            'arm_subscriber = student_xarm_control.arm_subscriber:main',
-            'pygame_publisher = student_xarm_control.pygame_publisher:main',
+            'pygamepublisher = xarm_pygame_controller.pygamepublisher:main',
+            'xarmsubscriber = xarm_pygame_controller.xarmsubscriber:main',
         ],
     },
 )

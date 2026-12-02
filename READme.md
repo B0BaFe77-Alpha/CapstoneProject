@@ -3,8 +3,8 @@ It is a pygame publishers that displays the x, y coordinatea and displays them o
 
 ## Overview
 UML class diagram (xarm_toolkit) and sequence diagram (click → topic → arm).
-
-
+![alt text](image.png)
+<video controls src="Arm.mov" title="Title"></video>
 ## Prerequisites
 The following software and hardware are required:
 
@@ -38,7 +38,7 @@ Terminal 3: ros2 node list / ros2 topic echo /target_xy
 pytest -v   (no hardware required — explain why)
 
 ## Demo
-Link to the 20–30 second demonstration video.
+
 
 ## Licence
 Your licence choice + licences of bundled dependencies it is liscend under the MIT License and the
