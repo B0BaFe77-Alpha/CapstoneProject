@@ -64,11 +64,24 @@ Terminal 3: ros2 node list / ros2 topic echo /target_xy
 
 
 ## Testing
-pytest -v   (no hardware required — explain why)
+## Testing
 
+Run the automated test suite from the package directory using:
+```bash
+pytest -v
+```
+
+**Why no hardware is required:** 
+The tests use the `mock` extra from `xarm_toolkit` (along with Python's `unittest.mock` / `pytest` fixtures) to simulate the xArm hardware interface. Rather than opening a physical USB/HID connection to a real robotic arm, the mock arm intercepts movement commands and verifies that the subscriber accurately converts incoming `(x, y)` ROS 2 messages into valid arm coordinates and API calls.
 ## Demo
 <video controls src="Arm.mov" title="Title"></video>
 
 ## Licence
 Your licence choice + licences of bundled dependencies it is liscend under the MIT License and the
 dpendiecieas are as follows
+It also relies on the following third-party dependencies, each governed by its own respective licence:
+* **ROS 2 Jazzy (`rclpy`):** Apache License 2.0
+* **Pygame:** GNU Lesser General Public License v2.1 (LGPL-2.1)
+* **xArm Python SDK:** BSD 3-Clause License
+* **HIDAPI (`hidapi`):** BSD / GPLv3 / HIDAPI License
+* **`xarm_toolkit`:** Provided course toolkit (see `xarm_toolkit` package metadata)
